@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: arial;
+}
+body form *{
+    z-index: 10;
+}
+body{
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    width: 100dvw;
+}
+@media screen and ( min-width: 0px ){
+    body form{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-width: 30%;
+        width: calc( 1400px - 100vw );
+        max-width: 80%;
+    }
+    body form h1{
+        color:  rgba(255,0,0,0.5);
+        font-weight: 700;
+        font-size: 2.5em;
+    }
+    body form p{
+        margin: 6% 0 4% 0;
+        color: #888;
+        text-align: center;
+    }
+    body form div{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+    body form div input{
+        width: 80%;
+        margin: 1% 0;
+        padding: 2.5% 2% 2.5% 10%;
+        outline: none;
+        border: none;
+        background: #eee;
+        color: #222;
+        border-radius: 4pt;
+        box-shadow: 1pt 1pt 1pt #ddd;
+    }
+    body form div i{
+        z-index: 11;
+    }
+    body form div i.type{
+        background: url(../image/Bookmark.svg);
+        position: absolute;
+        left: 6%;
+        display: block;
+        height: 24pt;
+        width: 24pt;
+        z-index: 11;
+    }
+    body form button{
+        margin: 4% 0;
+        width: 50%;
+        outline: none;
+        border: none;
+        color: white;
+        background: rgba(255,0,0,0.5);
+        padding: 3% 0;
+        border-radius: 21pt;
+    }
+    .animate{
+        position: fixed;
+        z-index: 0;
+        animation: up 0.1s linear;
+        width: 100%;
+        bottom: -50%;
+        display: flex;
+        justify-content: center;
+    }
+    .animate *{
+        display: block;
+        position: absolute;
+        background:rgba(255,0,0,0.5);
+    }
+    .animate i.main{
+        height:80dvh;
+        width:90dvh;
+        border-radius: 50%;
+        bottom: 0;
+    }
+}
+@media screen and ( max-width: 800px ){
+    body form h1{
+        font-size: 2.2em;
+    }
+    body form p{
+        word-break: break-all;
+        font-size: 12pt;
+    }
+    body form div input{
+        width: 90%;
+        padding: 4% 2% 4% 10%;
+    }
+    body form div i.type{
+        left: 0%;
+    }
+    body form div{
+        margin: 1% 0;
+    }
+    body form button{
+        width: 98%;
+        padding: 4% 0;
+        border-radius: 4pt;
+    }
+    .animate .main{
+        transform: translateY(10%);
+        box-shadow: 0vh -3.5vh 0.5vh rgba(255, 0, 0, 0.268);
+    }
+}
+@keyframes up{
+    from{
+        bottom: -100%;
+    }
+    to{
+        bottom: -50%;
+    }
+}

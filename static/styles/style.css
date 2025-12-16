@@ -1,0 +1,436 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    font-size: 12pt;
+    border-radius: 5pt;
+    color: #999;
+    background: #e3e3e3;
+    hyphens: auto;
+}
+html{
+    background: rgba(255, 100, 100, 0.2 );
+}
+html, body{
+    height: 100dvh;
+    width: 100dvw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+@media screen and (min-width: 800px){
+    body * {
+        display: none;
+    }
+    body{
+        background: white;
+    }
+    body::after{
+        content: "without responsable for your device!!!";
+        font-weight: 500;
+        overflow: hidden;
+        width: 100%;
+        text-align: center;
+        max-height: 1em;
+        margin: 1% 0;
+        font-size: 3em;
+        animation: loadup 1s linear;
+    }
+    body::before{
+        content: "AppNews";
+        color: red;
+        font-size: 6em;
+        font-weight: 900;
+        -webkit-text-stroke: 1pt white;
+        animation: loadup 1s linear;
+    }
+}
+@media screen and (max-width: 800px){
+ body .show{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: white;
+ }
+ body .show h1{
+    font-size: 21pt;
+    width: 60%;
+    text-align: center;
+    padding: 2% 8%;
+    border-radius: 0;
+    border: 4pt solid;
+    border-top: none;
+    border-bottom: none;
+    animation: open 1s linear;
+    overflow-x: hidden;
+    z-index: 5;
+    background: white;
+ }
+ body .show h1::after{
+    content: "NEWS";
+    color:rgba(255, 50, 50);
+ }
+ body .show .point{
+    width: 90%;
+    display: block;
+    position: absolute;
+    padding: 1% 1%;
+    z-index: 0;
+    background: rgba(255, 100, 100, 0.5 );
+    border-radius: 0;
+ }
+ body .show:has(.point) h1{
+    border-color: red;
+ }
+  body .show:not(:has(.point)) h1{
+    border-color: #eee;
+ }
+ body .show p{
+    margin-top: 5%;
+    white-space: pre-wrap;
+    background: transparent;
+ }
+ body .show .start{
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 3% 6%;
+    width: 60%;
+    border-radius: 21pt;
+    position: absolute;
+    bottom: 30%;
+    animation: loadup 2s linear;
+ }
+ #layout{
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+ .main *:not(#layout * * ) {
+    margin: 1% 0;
+    width: 90%;
+    position: relative;
+ }
+ .main * * *:not( #layout * * * *){
+    animation: loadup 0.8s linear;
+ }
+ .main{
+    background: white;
+    z-index: 20;
+ }
+ *~.main{
+   display: none;
+ }
+  .brand{
+    background: #ddd;
+    min-height: 250px;
+    height: 30dvh;
+    border-radius: 21pt;
+    padding: 1%;
+    border: 1pt solid;
+    display: flex;
+    justify-content: center;
+    position: relative;
+ }
+ .brand article{
+    position: absolute;
+    background: white;
+    padding: 4%;
+    padding-top: 8%;
+    width: 80%;
+    border-radius: 21pt;
+    bottom: -10%;
+    border: 1pt solid;
+ }
+ .brand article *{
+    background: transparent;
+ }
+ .brand article legend{
+    color: rgba(255,50,50,0.9);
+    font-weight: 600;
+ }
+ .brand article p{
+    margin: 3% 0;
+    word-break: normal;
+    font-family: arial;
+    line-height: 120%;
+    letter-spacing: 0.5pt;
+    font-weight: 600;
+    color: #666;
+    font-size: 14pt;
+    text-transform: uppercase;
+    text-overflow: ellipsis;
+    overflow-y: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+ }
+ .brand footer *{
+    font-weight: 400;
+    font-family: tahoma;
+    font-size: 10pt;
+    color: #666;
+ }
+ .list{
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    padding: 6% 0 2% 0;
+ }
+ .list *:not(.image){
+    background: transparent;
+ }
+ .infomenu{
+    width: 100%;
+    padding: 4% 0;
+    border-bottom: 1pt solid #ddd;
+    display: flex;
+ }
+ .infomenu .image{
+    display: block;
+    height: 98%;
+    width: 26%;
+    border: 1pt solid;
+ }
+ .infomenu span{
+    width: 70%;
+    padding-left: 2%;
+ }
+ .infomenu span p{
+    word-break: normal;
+    display: -webkit-box;
+    text-overflow: ellipsis;
+    overflow-y: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+ }
+ body .infomenu legend{
+    color: rgba(255, 100, 100, 0.8 );
+    font-size: 10pt;
+    font-weight: 700;
+    margin: 2% 0;
+ }
+ .infomenu time{
+    color: #777;
+    font-size: 10pt;
+ }
+ .theme{
+    font-size: 16pt;
+    border-radius: 0;
+    padding: 0.5% 0;
+ }
+ .publicity{
+    height: 40dvh;
+    min-height: 40dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+ .publicity .image{
+    background: #ccc;
+    width: 100%;
+    height: 60%;
+    border-radius: 0;
+ }
+ .publicity span{
+    height: 36%;
+    padding: 2% 0;
+    width: 90%;
+ }
+ .publicity span legend{
+    font-weight: 600;
+ }
+ .publicity span p{
+    margin: 2% 0;
+    word-break: normal;
+    display: -webkit-box;
+    overflow-y: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    text-overflow: ellipsis;
+ }
+ .info *:not(#layout * * ){
+    width: 100%;
+ }
+ .info *{
+    background: transparent;
+ }
+ .info{
+    background: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    animation: loadup 0.5s linear;
+    height: 100dvh;
+    width: 100dvw;
+ }
+ body:has(.info) .main{
+   display: none;
+ }
+ .banner{
+    height: 50dvh;
+    min-height: 50dvh;
+    width: 100dvw;
+    background-image: linear-gradient(to bottom, gray 90%,white);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+ }
+ .banner p{
+    color: white;
+    font-size: 18pt;
+    font-weight: 600;
+    width: 90%;
+    text-transform: uppercase;
+ }
+ .banner *{
+    animation: deeploadup 1s linear;
+ }
+ .banner legend{
+    color: red;
+    margin: 4% 0;
+    width: 90%;
+    font-weight: 700;
+    opacity: 0.6;
+ }
+ .banner footer{
+    width: 90%;
+ }
+ .banner time{
+    font-weight: 600;
+ }
+ .banner #local{
+    margin-left: 3%;
+ }
+ .info .content{
+    width: 90%;
+    max-width: 90%;
+    min-height:max-content;
+ }
+ .content .intro{
+    color: #777;
+    font-weight: 600;
+    margin: 2% 0 4% 0;
+    line-height: 130%;
+ }
+ .content .paragraph{
+    word-break: normal;
+    text-align: justify;
+    line-height: 130%;
+ }
+ .content .image{
+    height: 40dvh;
+    width: 98%;
+    background: #ddd;
+    border: 1pt solid #bbb;
+    display: block;
+    border-radius: 0;
+    margin: 4% 0 0 0;
+ }
+ .content a{
+   color: red;
+   opacity: 0.6;
+ }
+ .content .alt{
+    font-size: 10pt;
+    opacity: 0.650;
+    margin-bottom: 4%;
+ }
+ .content summary{
+    margin: 2% 0;
+    color: #777;
+    font-family: tahoma;
+    margin-top: 5%;
+    font-weight: 600;
+ }
+ .content .voice{
+    margin: 1% 0;
+    font-family: monospace;
+    border-left: 1pt solid;
+    border-radius: 0;
+    padding-left: 2%;
+ }
+ .process{
+   width: 100%;
+   height: max-content;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+ .process i{
+   display: block;
+   --height: 20pt;
+   height: var(--height);
+   width: var(--height);
+   margin: 5% 0 0 0;
+   border-radius: 50%;
+   border: 2pt solid red;
+   border-left-color: transparent;
+   animation: routing 1s infinite;
+   position: relative;
+ }
+ *:has(.process+*) .process{
+   display: none;
+   margin: 0;
+ }
+ .info .list{
+   max-width: 90%;
+ }
+ .message::first-letter{ text-transform: uppercase; }
+}
+@keyframes loadup{
+    from{
+        opacity: 0;
+        transform: translateY(50%);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes deeploadup{
+    from{
+        opacity: 0;
+        transform: translateY(100%);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes zoomout{
+    from{ overflow: hidden; height: 0; width: 0; border-radius: 50%;}
+    to{ overflow: hidden; height: 100dvh; width: 100dvw; border-radius: 21pt;}
+}
+@keyframes open{
+    from{width: 0;border-color: red;}
+    to{width: 60%;} 
+}
+@keyframes loaddown{
+    from{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to{
+        opacity: 0;
+        transform: translateY(50%);
+    }
+}
+@keyframes routing{
+    from{
+        transform: rotateZ(0);
+    }
+    to{
+        transform: rotateZ(360deg);
+    }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROUTE NOT FOUND</title>
+    <style>
+       @media screen and ( min-width: 0px ) {
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: arial;
+        }
+        body{
+            height: 100dvh;
+            width: 100dvw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: #eee;
+        }
+        h1{
+            font-size: 4em;
+            color: #dd204d;
+        }
+        h2{
+            margin: 4% 0;
+            color: rgba(255, 0, 0, 0.618);
+            font-size: 16pt;
+        }
+        p{
+            color: #777;
+            font-size: 12pt;
+            text-align: center;
+            width: 90%;
+        }
+        button{
+            border: none;
+            width: max-content;
+            padding: 4% 8%;
+            border-radius: 21pt;
+            cursor: pointer;
+            margin-top: 4%;
+            background-color: #dd204d;
+            color: white;
+        }}
+        @media screen and ( min-width: 800px ) {
+            button{
+                padding: 1% 4%;
+                margin-top: 1%;
+            }
+            h2{
+                margin: 2% 0;
+            }
+        }
+    </style>
+</head>
+<body>
+ <H1>404</H1>
+ <h2>route not found</h2>
+ <p>Voce tentou aceder uma rota sem fundo, por favor tente novamente ou mais tarde</p>
+<button onclick="location.href=location.origin;">rota inicial</button>
+</body>
+</html>

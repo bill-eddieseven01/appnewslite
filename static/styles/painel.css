@@ -1,0 +1,308 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: arial;
+}
+body{
+    height: 100dvh;
+    width: 100dvw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@media screen and ( min-width: 0px ) {
+    nav{
+        height: 80%;
+        width: 80%;
+        border: 1pt solid gray;
+        background: #3333339f;
+        color: white;
+        display: flex;
+        padding: 0.8%;
+        backdrop-filter: blur(7pt);
+    }
+    nav menu{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 20%;
+        align-items: center;
+    }
+    nav menu label{
+        width: 90%;
+        padding: 3% 1% 3% 5%;
+        border: 1pt solid gray;
+        margin: 1% 0;
+    }
+    nav menu label:has(input:checked){
+        background: red;
+        color: white;
+        border-right: 7pt solid red;
+    }
+    nav menu input{
+        display: none;
+    }
+    nav main{
+        border-left: 2pt solid white;
+        height: 100%;
+        width: 80%;
+        overflow-y: auto;
+        overflow-x: hid;
+    }
+    nav main::-webkit-scrollbar-thumb{
+        width: 3pt;
+        background-color: red;
+    }
+    nav main .search{
+        background: #eee;
+        display: flex;
+        flex-direction: column;
+        color: #333;
+        margin: 0 1%;
+        padding: 1% 1% 1% 1%;
+        width: 60dvw;
+    }
+    nav:not(:has(#newsall:checked)) main.newschannel, nav:not(:has(#notification:checked)) main.notification, nav:not(:has(#channel:checked)) main.about,
+    nav:not(:has(#resume:checked)) main.resume,nav:not(:has(#postnews:checked)) main.postnews{
+        display: none;
+    }
+    .search span{
+        margin: 0.5% 0;
+        display: flex;
+    }
+    .search span output{
+        display: block;
+        width: 10%;
+        font-weight: 600;
+        color: #333;
+        padding: 1% 0;
+    }
+    .search span .show{
+        padding: 1%;
+        background: red;
+        color: white;
+        text-align: right;
+    }
+    #audience .show{
+        width: 70%;
+    }
+     #rejecting .show{
+        width: 70%;
+    }
+     #viewing .show{
+        width: 40%;
+    }
+     #audience .show{
+        width: 50%;
+    }
+     #subscritors .show{
+        width: 0%;
+    }
+     #audience .show{
+        width: 70%;
+    }
+    .news, .newschannel .news{
+        background-color: transparent;
+        padding: 1% 1%;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        align-items: start;
+        justify-content: start;
+    }
+    .newschannel{
+        overflow: hidden;
+    }
+    .newschannel .news{
+        overflow-y: auto;
+        height: 92%;
+        width: 98%;
+        border: 1pt solid white;
+    }
+    .infomenu{
+    width: 100%;
+    min-width: 100%;
+    max-height: 15dvh;
+    padding: 1% 0;
+    border-bottom: 1pt solid #ddd;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+ }
+ .infomenu .image{
+    display: block;
+    height: 14dvh;
+    width: 20%;
+    border: 1pt solid white;
+    background: #999;
+ }
+ .infomenu span{
+    height: 96%;
+    width: 70%;
+    padding-left: 2%;
+    position: relative;
+ }
+ .infomenu span p{
+    hyphens: auto;
+    word-break: normal;
+    display: -webkit-box;
+    text-overflow: ellipsis;
+    overflow-y: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: 2em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #ddd;
+    hyphens: auto;
+ }
+ body .infomenu legend{
+    color: rgba(255, 0, 0, 0.8 );
+    font-size: 10pt;
+    font-weight: 700;
+    margin: 1% 0;
+ }
+ .infomenu time{
+    color: #ccc;
+    font-size: 10pt;
+ }
+ .infomenu time b{
+    color: white;
+ }
+ .infomenu .opt{
+    position: absolute;
+    bottom: 1%;
+    left: 3%;
+    display: flex;
+ }
+ .infomenu .opt button{
+    border: none;
+    padding: 8% 18%;
+    background: rgba(255, 0, 0, 0.76);
+    color: white;
+    cursor: pointer;
+    margin: 0 8% 0 0;
+ }
+  .infomenu .opt button:first-child{
+    border: 1pt solid white;
+    color: white;
+    background: transparent;
+  }
+ .theme{
+    font-size: 16pt;
+    border-radius: 0;
+    padding: 0.5% 0;
+ }
+ main.ppp{
+    padding-left: 2%;
+ }
+ main.ppp h1{
+    color: red;
+    margin-bottom: 1%;
+ }
+ main.postnews p:not( main  * *), main.notification p:not( main  * *){
+    color: #444;
+    margin: 1% 0;
+    font-size: 14pt;
+ }
+ main.ppp div.input{
+    border-left: 2pt solid red;
+    padding: 0 1%;
+    margin: 1% 0;
+ }
+ .none{ display: none; }
+  main.ppp div.input p{
+    margin: 1% 0;
+    width: 50%;
+    color: #ccc;
+  }
+   main.ppp div.input input, main.ppp div.input TEXTAREA{
+    padding: 1%;
+    resize: none;
+    width: 50%;
+    outline: none;
+   }
+    .main .about{
+        width: 98%;
+        padding: 1%;
+    }
+   .main .about label.image{
+    display: block;
+    width: 98%;
+    height: 40%;
+   }
+      .main .about input{
+        width: 90%;
+        padding: 1% 2%;
+        font-size: 12pt;
+        margin: 1% 0;
+        border: 2pt outset red; 
+        outline: none;
+        font-weight: 800;
+      }
+    .main .about textarea{
+        width: 90%;
+        padding: 2%;
+        height: 28dvh;
+        resize: none;
+        border: 2pt outset red; 
+        outline: none;
+        color: #444;
+    }
+    main.ppp div.input input::placeholder, main.ppp div.input TEXTAREA::placeholder{
+        color: #444;
+        opacity: 0.8;
+    }
+     main.ppp div.input select{
+        background: #aaa;
+        color: white;
+        border: none;
+        padding: 1% 4% 1% 2%;
+     }
+      main.ppp div.line{
+        display: flex;
+        margin: 4% 0 0 0;
+      }
+       main.ppp div.line button{
+        background: red;
+        padding: 1% 5%;
+        border-radius: 4pt;
+        border: none;
+        color: white;
+        margin: 0 1% 0 0;
+       }
+       main.ppp div.line button[type=reset]{
+        background: #aaa;
+       }
+    .d{
+        position: fixed;
+        background: red;
+        height: 70dvh;
+        width: 70dvw;
+        z-index: -10;
+        bottom: -20%;
+        right: -20%;
+        opacity: 0.8;
+        border-radius: 28pt;
+        transform: rotateZ(-45deg) scaleX(3);
+    }
+}
+@media screen and ( max-width: 800px ) {
+    body{
+        background: #eee;
+        flex-direction: column;
+    }
+    body *{
+        display: none;
+    }
+    body::before{
+        color: red;
+        content: "Appnews";
+        margin: 4% 0;
+        font-size: 21pt;
+    }
+    body::after{
+        content: "This page is not supported for this device";
+        color: #aaa;
+    }
+}

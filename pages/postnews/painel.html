@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de produtor</title>
+    <link rel="stylesheet" href="../../styles/painel.css">
+</head>
+<body>
+    <nav class="main">
+        <menu>
+           <!-- <label for="resume">
+            <input type="radio"  name="sep" id="resume">
+            <output>resume</output>
+           </label> -->
+           <label for="newsall">
+            <input type="radio" checked name="sep" id="newsall">
+            <output>noticias do canal</output>
+           </label>
+           <label for="postnews">
+            <input type="radio" name="sep" id="postnews">
+            <output>postar noticias</output>
+           </label>
+           <!-- <label for="notification">
+            <input type="radio" name="sep" id="notification">
+            <output>postar notificacoes</output>
+           </label> -->
+           <label for="channel">
+            <input type="radio" name="sep" id="channel">
+            <output>sobre o canal</output>
+           </label>
+        </menu>
+        <main class="resume">
+           <div class="search">
+            <span id="subscritors"><output>subscritos</output><i class="show">90%</i></span>
+            <span id="audience"><output>audiencia</output><i class="show">90%</i></span>
+            <span id="rejecting"><output>rejeicao</output><i class="show">90%</i></span>
+            <span id="viewing"><output>visualizacoes</output><i class="show">90%</i></span>
+            <span id="attection"><output>retencao</output><i class="show">90%</i></span>
+           </div>
+           <div class="news">
+            <legend class="theme">AS MELHORES NOTICIAS</legend>
+             <menu class="infomenu"><i class="image"></i>
+            <span>
+                <p>o ministerio dos transporte distribui mais de 600 autocarros a provincia de luanda em que na qual 124 sao dedicados para o municipio de Belas</p>
+                <legend>BREAKING NEWS</legend>
+                <time datetime="10-10-2025">ainda hoje</time>
+            </span>
+            </menu>
+             <menu class="infomenu"><i class="image"></i>
+            <span>
+                <p>o ministerio dos transporte distribui mais de 600 autocarros a provincia de luanda em que na qual 124 sao dedicados para o municipio de Belas</p>
+                <legend>BREAKING NEWS</legend>
+                <time datetime="10-10-2025">ainda hoje</time>
+            </span>
+            </menu>
+             <menu class="infomenu"><i class="image"></i>
+            <span>
+                <p>o ministerio dos transporte distribui mais de 600 autocarros a provincia de luanda em que na qual 124 sao dedicados para o municipio de Belas</p>
+                <legend>BREAKING NEWS</legend>
+                <time datetime="10-10-2025">ainda hoje</time>
+            </span>
+            </menu>
+             <menu class="infomenu"><i class="image"></i>
+            <span>
+                <p>o ministerio dos transporte distribui mais de 600 autocarros a provincia de luanda em que na qual 124 sao dedicados para o municipio de Belas</p>
+                <legend>BREAKING NEWS</legend>
+                <time datetime="10-10-2025">ainda hoje</time>
+            </span>
+            </menu>
+             <menu class="infomenu"><i class="image"></i>
+            <span>
+                <p>o ministerio dos transporte distribui mais de 600 autocarros a provincia de luanda em que na qual 124 sao dedicados para o municipio de Belas</p>
+                <legend>BREAKING NEWS</legend>
+                <time datetime="10-10-2025">ainda hoje</time>
+            </span>
+            </menu>
+           </div>
+        </main>
+        <main class="newschannel ppp">
+            <h1>NOTICIAS DO CANAL</h1>
+            <div class="news"></div>
+        </main>
+        <main class="postnews ppp">
+            <h1>POSTNEWS</h1>
+            <p>Publique as noticias de maior relevo na sua comunidade e mantem-os informado dentro da AppNews lite</p>
+           <form onsubmit="event.preventDefault();postnews( this )">
+            <div class="input">
+                <p>Insira o titulo do noticiario. É este texto que será a primeira coisa que o seu usuario verá, por isso deverá chamar a maior atenção possivel</p>
+                <input autofocus type="text" required name="title" placeholder="titulo chamativo" id="title">
+            </div>
+            <div class="input">
+                <p>Insira uma intro para sua noticia. Após o usuario clicar em sua noticia, esse texto é o factor que determina se ele vai ler até ao final ou vai parar por aí</p>
+                <textarea rows="7" name="intro" required placeholder="intro do noticiario" id="intro"></textarea>
+            </div>
+             <div class="input">
+                <p>Por cá você escreve o noticiario de facto. Desenvolva a noticia, porém, usando principios HyperText Markup para a ediçáo</p>
+                <textarea rows="7" name="description" required placeholder="description do noticiario" id="description"></textarea>
+            </div>
+             <div class="input">
+                <p>Insira uma imagem para a capa do seu noticiario. Ela tem que ser atraente e estilosa, para atrair o maior numero de cliques possivel</p>
+               <label for="background">
+                <input type="file" name="background" accept="image/*" onchange="
+                    const r = new FileReader()
+                    r.onload = e=>{
+                        const el = document.querySelector('label:has(#background)').style
+                        el.background = `url(${ e.target.result })`
+                        el.backgroundSize = '100% 100%'
+                    }
+                    " id="background">
+               </label>
+            </div>
+             <div class="input">
+                <p>Insira uma intro para sua noticia. Após o usuario clicar em sua noticia, esse texto é o factor que determina se ele vai ler até ao final ou vai parar por aí</p>
+                <select name="local" id="local">
+                    <option value="ramiros">ramiros</option>
+                    <option value="kateba">kateba</option>
+                    <option value="barra-kz">barra-kz</option>
+                    <option value="km30">km30</option>
+                    <option value="km32">km32/cajueiros</option>
+                    <option value="matadouro">matadouro</option>
+                    <option value="floresta">floresta</option>
+                    <option value="palmerinhas">palmerinhas</option>
+                    <option value="pingo-doce">pingo-doce</option>
+                    <option value="verdinha">verdinha</option>
+                    <option value="lagoa">lagoa</option>
+                    <option value="boa-esperanca">boa-esperanca</option>
+                    <option value="*">todo o belas</option>
+                </select>
+            </div>
+            <div class="line">
+                <button type="submit">publicar noticiario</button>
+                <button type="reset" onclick="if ( window.updating ) document.querySelector('#newsall').click();delete window.updating;">cancelar</button>
+            </div>
+           </form>
+        </main>
+        <main class="notification ppp">
+            <h1>NOTIFICATION</h1>
+            <p>Publique as noticias de maior relevo na sua comunidade e mantem-os informado dentro da AppNews lite</p>
+           <form onsubmit="event.preventdefault();">
+            <div class="input">
+                <p>Insira o titulo do notificatorio. É este texto que será a primeira coisa que o seu usuario verá, por isso deverá chamar a maior atenção possivel</p>
+                <input autofocus type="text" required name="title" placeholder="titulo chamativo" id="title">
+            </div>
+            <div class="input">
+                <p>Insira uma intro para sua noticia. Após o usuario clicar em sua noticia, esse texto é o factor que determina se ele vai ler até ao final ou vai parar por aí</p>
+                <textarea rows="7" name="intro" required placeholder="intro do notificatorio" id="intro"></textarea>
+            </div>
+             <div class="input">
+                <p>Insira uma imagem para a capa do seu notificatorio. Ela tem que ser atraente e estilosa, para atrair o maior numero de cliques possivel</p>
+               <label for="background">
+                <input type="file" name="background" required accept="image/*" onchange="
+                    const r = new FileReader()
+                    r.onload = e=>{
+                        const el = document.querySelector('label:has(#background)').style
+                        el.background = `url(${ e.target.result })`
+                        el.backgroundSize = '100% 100%'
+                    }
+                    " id="background">
+               </label>
+            </div>
+             <div class="line">
+                <button type="submit">publicar noticiario</button>
+                <button type="reset">cancelar</button>
+            </div>
+            </form>
+        </main>
+        <main class="about"></main>
+    </nav>
+    <i class="d"></i>
+</body>
+<script src="../../post.js"></script>
+</html>

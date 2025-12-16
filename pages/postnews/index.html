@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postar noticias</title>
+    <link rel="stylesheet" href="../styles/clogin.css">
+</head>
+<body>
+   <form action="/postnews" method="post">
+    <h1>Appnews channel</h1>
+    <p>Acesse seu canal de produtor de conteudo AppNews lite  e mantem ligado a sua comunidade com as melhores noticias da sua comunidade em apenas um clique</p>
+    <div class="input"><i class="type user"></i><input placeholder="numero de telefone" required  type="text" name="userphone" id="userphone"></div>
+    <div class="input"><i class="type password"></i><input placeholder="senha segura" required  type="password" name="password" id="password"><i class="button" onclick="const ip=document.querySelector('input#password'); ip.type = ip.type=='password' ? 'text' : 'password';return false;"></i></div>
+    <button type="submit">Acessar painel</button>
+   </form>
+   <nav class="animate">
+    <i class="left"></i>
+    <i class="right"></i>
+    <i class="main"></i>
+   </nav>
+</body>
+</html>
